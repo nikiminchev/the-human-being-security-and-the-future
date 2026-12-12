@@ -114,3 +114,24 @@ Working document. It does not represent a final formulation or approval of a new
 The author's original formulation and the original dialogue are preserved as the starting point.
 
 https://zenodo.org/records/24637157
+
+
+---
+
+## Subsequent project development
+
+Version: 0.2.0 — 2026-12-12
+
+The original dialogue and working notes above remain unchanged.
+
+Subsequently adopted project principles and open research
+questions are documented separately:
+
+- [Project principles — English and Bulgarian](PRINCIPLES.md)
+- [Changelog](CHANGELOG.md)
+
+These additions do not constitute a final formulation
+of Paragraph 23.
+
+The Zenodo reference above identifies the earlier publication.
+Version 0.2.0 is a GitHub documentation update.
